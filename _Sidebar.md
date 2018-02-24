@@ -2,7 +2,7 @@
 
 ***
 
-[Home](/wiki/_Sidebar/_edit)<BR>
-[About me](/wiki/About-me)<BR>
+[Home](/DubhAd/Home-AssistantConfig/wiki)<BR>
+[About me](/DubhAd/Home-AssistantConfig/wiki/About-me)<BR>
 <BR>
-[My HA UI](/wiki/My-HA-UI)
+[My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
