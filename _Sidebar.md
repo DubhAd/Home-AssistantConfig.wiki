@@ -17,6 +17,12 @@
 * [Weather](/DubhAd/Home-AssistantConfig/wiki/View-Weather)
 * [Media](/DubhAd/Home-AssistantConfig/wiki/View-Media)
 * [Train status](/DubhAd/Home-AssistantConfig/wiki/View-Train-status)
+* [Network](/DubhAd/Home-AssistantConfig/wiki/View-Network)
+* [Information](/DubhAd/Home-AssistantConfig/wiki/View-Information)
+* [Automations](/DubhAd/Home-AssistantConfig/wiki/View-Automations)
+* [Alarm Automations](/DubhAd/Home-AssistantConfig/wiki/View-Alarm-Automations)
+* [Inputs](/DubhAd/Home-AssistantConfig/wiki/View-Inputs)
+* [Scripts](/DubhAd/Home-AssistantConfig/wiki/View-Scripts)
 
 ***
 
