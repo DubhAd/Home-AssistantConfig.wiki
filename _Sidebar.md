@@ -10,6 +10,7 @@
 [My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
 * [Lights and switches](/DubhAd/Home-AssistantConfig/wiki/View-Lights-and-Switches)
+* [Rooms](/DubhAd/Home-AssistantConfig/wiki/View-Rooms)
 
 ***
 
