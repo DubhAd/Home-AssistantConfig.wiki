@@ -1,1 +1,0 @@
-See my [blog here](https://ceard.tech/).
