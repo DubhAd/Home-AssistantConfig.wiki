@@ -20,7 +20,7 @@
 
 ***
 
-[Hardware](/DubhAd/Home-AssistantConfig/wiki/Hardware)
+[Hardware](/DubhAd/Home-AssistantConfig/wiki/Hardware)  
 [Software](/DubhAd/Home-AssistantConfig/wiki/Software)
 
 ***
