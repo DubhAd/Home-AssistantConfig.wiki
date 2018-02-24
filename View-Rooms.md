@@ -1,5 +1,7 @@
 A single view of all the rooms in the house
 
+This is another view that's not really used.
+
 ![View](https://i.imgur.com/4lflcZY.png)
 
 Sections:
