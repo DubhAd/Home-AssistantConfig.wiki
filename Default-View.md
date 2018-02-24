@@ -1,6 +1,6 @@
-# Default View
-
 The default view is intended as the quick overview of the state of the house, for when Floorplan or HA Dashboard aren't used.
+
+It's really the only view that anybody other than I uses.
 
 ![Default View](https://i.imgur.com/GIQSKJM.png)
 
