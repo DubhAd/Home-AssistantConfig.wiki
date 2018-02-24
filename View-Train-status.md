@@ -1,6 +1,6 @@
 Provides a view of the status of the upcoming trains
 
-[View](https://i.imgur.com/8O117LT.png)
+![View](https://i.imgur.com/8O117LT.png)
 
 Sections:
 
