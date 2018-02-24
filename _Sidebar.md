@@ -12,6 +12,6 @@
 
 ***
 
-[Home Assistant](https://home-assistant.io/)
-[Community forum](https://community.home-assistant.io/)
+[Home Assistant](https://home-assistant.io/)<BR>
+[Community forum](https://community.home-assistant.io/)<BR>
 [Discord chat](https://discord.gg/c5DvZ4e)
