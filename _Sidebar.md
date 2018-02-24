@@ -1,5 +1,8 @@
 [My blog](https://ceard.tech/)
 
-[Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
+***
 
-[Home Assistant](https://home-assistant.io/)
+[Home](/wiki/_Sidebar/_edit)<BR>
+[About me](/wiki/About-me)<BR>
+<BR>
+[My HA UI](/wiki/My-HA-UI)
