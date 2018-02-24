@@ -13,6 +13,10 @@
 * [Rooms](/DubhAd/Home-AssistantConfig/wiki/View-Rooms)
 * [Second bedroom](/DubhAd/Home-AssistantConfig/wiki/View-Second-Bedroom)
 * [People](/DubhAd/Home-AssistantConfig/wiki/View-People)
+* [Cameras](/DubhAd/Home-AssistantConfig/wiki/View-Cameras)
+* [Weather](/DubhAd/Home-AssistantConfig/wiki/View-Weather)
+* [Media](/DubhAd/Home-AssistantConfig/wiki/View-Media)
+* [Train status](/DubhAd/Home-AssistantConfig/wiki/View-Train-status)
 
 ***
 
