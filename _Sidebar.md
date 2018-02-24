@@ -20,6 +20,11 @@
 
 ***
 
+[Hardware](/DubhAd/Home-AssistantConfig/wiki/Hardware)
+[Software](/DubhAd/Home-AssistantConfig/wiki/Software)
+
+***
+
 [Home Assistant](https://home-assistant.io/)  
 [Community forum](https://community.home-assistant.io/)  
 [Discord chat](https://discord.gg/c5DvZ4e)
