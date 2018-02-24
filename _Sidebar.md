@@ -1,4 +1,4 @@
-[Blog](https://ceard.tech/)
+[My blog](https://ceard.tech/)
 
 [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
 
