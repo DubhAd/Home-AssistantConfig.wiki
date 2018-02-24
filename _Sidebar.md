@@ -11,7 +11,7 @@
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
 * [Lights and switches](/DubhAd/Home-AssistantConfig/wiki/View-Lights-and-Switches)
 * [Rooms](/DubhAd/Home-AssistantConfig/wiki/View-Rooms)
-* [Second bedroom](/DubhAd/Home-AssistantConfig/wiki/View-Second Bedroom)
+* [Second bedroom](/DubhAd/Home-AssistantConfig/wiki/View-Second-Bedroom)
 
 ***
 
