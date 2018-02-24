@@ -9,3 +9,9 @@
 
 [My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
+
+***
+
+[Home Assistant](https://home-assistant.io/)
+[Community forum](https://community.home-assistant.io/)
+[Discord chat](https://discord.gg/c5DvZ4e)
