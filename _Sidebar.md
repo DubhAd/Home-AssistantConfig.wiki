@@ -7,6 +7,10 @@
 
 ***
 
+[Automations](/DubhAd/Home-AssistantConfig/wiki/Automations)
+
+***
+
 [My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
 * [Lights and switches](/DubhAd/Home-AssistantConfig/wiki/View-Lights-and-Switches)
@@ -23,6 +27,9 @@
 * [Alarm Automations](/DubhAd/Home-AssistantConfig/wiki/View-Alarm-Automations)
 * [Inputs](/DubhAd/Home-AssistantConfig/wiki/View-Inputs)
 * [Scripts](/DubhAd/Home-AssistantConfig/wiki/View-Scripts)
+
+* [Floorplan](/DubhAd/Home-AssistantConfig/wiki/View-Floorplan)
+* [HA Dashboards](/DubhAd/Home-AssistantConfig/wiki/View-HADashboard)
 
 ***
 
