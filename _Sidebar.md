@@ -28,6 +28,7 @@
 * [Inputs](/DubhAd/Home-AssistantConfig/wiki/View-Inputs)
 * [Scripts](/DubhAd/Home-AssistantConfig/wiki/View-Scripts)
 
+Other UIs
 * [Floorplan](/DubhAd/Home-AssistantConfig/wiki/View-Floorplan)
 * [HA Dashboards](/DubhAd/Home-AssistantConfig/wiki/View-HADashboard)
 
