@@ -14,6 +14,8 @@ I prefer to define my widgets centrally, so I can re-use them trivially.
 
 ***
 
+The rest of these are largely forgotten. I really need wall mounted tables before these'll make any sense.
+
 ## Downstairs
 ![Screenshot of dashboard](https://i.imgur.com/YJyWMlS.png)
 
