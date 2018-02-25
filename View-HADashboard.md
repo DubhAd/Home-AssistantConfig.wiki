@@ -10,7 +10,7 @@ All the key things, the state of the (downstairs) lights, the exterior doors, an
 
 ## Widgets
 
-I prefer to define my widgets centrally, so I can re-use them. This file holds all the widgets.
+I prefer to define my widgets centrally, so I can re-use them trivially.
 
 ***
 
