@@ -8,7 +8,7 @@
 
 ***
 
-[Automations](/DubhAd/Home-AssistantConfig/wiki/Automations)  
+[Automations](/DubhAd/Home-AssistantConfig/wiki/Automations)
 * [Batteries](/DubhAd/Home-AssistantConfig/wiki/Automations-for-batteries)  
 
 ***
