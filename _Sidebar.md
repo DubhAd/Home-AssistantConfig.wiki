@@ -4,6 +4,7 @@
 
 [Home](/DubhAd/Home-AssistantConfig/wiki)  
 [About me](/DubhAd/Home-AssistantConfig/wiki/About-me)  
+[My HA install](/DubhAd/Home-AssistantConfig/wiki/HA-install)  
 
 ***
 
