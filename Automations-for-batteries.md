@@ -1,0 +1,3 @@
+I have a range of battery powered sensors, all Z-Wave so far, that report their battery level (or report something they claim to be their battery level).
+
+This is a set of automations that will generate alerts when the battery gets to 25%, 10%, and then 5% (if it makes it that far). The notification includes the battery type, except for the ones that have built in batteries (the [Sensative strips](https://www.stripsbysensative.com)) where it just tells me to buy a replacement.
