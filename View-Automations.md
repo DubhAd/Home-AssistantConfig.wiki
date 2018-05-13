@@ -1,4 +1,4 @@
-Four tabs containing all the automations
+Five tabs containing all the automations
 
 ![View](https://i.imgur.com/SFPkwFD.png)
 
