@@ -47,16 +47,18 @@ When the **-** button is held down, the remote sends Scene ID 22, triggering the
 
 # Other automations
 
-* [`automation.bedhead-light-bright-sunrise`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-bright-sunrise.yaml)
-* [`automation.bedhead-light-dim-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-2.yaml)
-* [`automation.bedhead-light-dim-late-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-late-2.yaml)
-* [`automation.bedhead-light-dim-late`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-late.yaml)
-* [`automation.bedhead-light-dim-midnight-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-midnight-2.yaml)
-* [`automation.bedhead-light-dim-midnight`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-midnight.yaml)
-* [`automation.bedhead-light-dim-sunset-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-sunset-2.yaml)
-* [`automation.bedhead-light-dim-sunset`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-sunset.yaml)
-* [`automation.bedhead-light-dim`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim.yaml)
-* [`automation.bedhead-light-left-on`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-left-on.yaml)
+It's possible to turn the Yeelight on, change the settings, and turn it off again before it actually turns on. I make full use of that here.
+
+* [`automation.bedhead-light-bright-sunrise`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-bright-sunrise.yaml) - Turns the bedhead light to white, and maximum brightness, at sunrise (for when it's turned on later)
+* [`automation.bedhead-light-dim-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-2.yaml) - At 22:15, if the light is off, dims it (roughly half brightness) and turns it off again
+* [`automation.bedhead-light-dim-late-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-late-2.yaml) - At 23:00 if the light is off, sets it to near minimum brightness and turns it off again
+* [`automation.bedhead-light-dim-late`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-late.yaml) - At 23:00 if the light is on, sets it to near minimum brightness
+* [`automation.bedhead-light-dim-midnight-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-midnight-2.yaml) - at midnight, if the light is off, set it to minimum brightness and red, then turn it off again
+* [`automation.bedhead-light-dim-midnight`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-midnight.yaml) - at midnight set it to minimum brightness and red
+* [`automation.bedhead-light-dim-sunset-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-sunset-2.yaml) - at sunset, set it to maximum brightness
+* [`automation.bedhead-light-dim-sunset`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-sunset.yaml) - at sunset, if the light is off, set it to maximum brightness and turn it off again
+* [`automation.bedhead-light-dim`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim.yaml) - At 22:15 dims it (roughly half brightness)
+* [`automation.bedhead-light-left-on`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-left-on.yaml) - If the light is left on for half an hour, between sunrise and sunset, and the media player is off, turn the light off
 * [`automation.bedhead_light_on_morning`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_light_on_morning.yaml)
 * [`automation.bedhead-light-on-night`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-on-night.yaml)
 * [`automation.bedhead_turn_off`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_off.yaml)
