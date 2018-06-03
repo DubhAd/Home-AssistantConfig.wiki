@@ -11,7 +11,7 @@
 [Automations](/DubhAd/Home-AssistantConfig/wiki/Automations)
 * [Batteries](/DubhAd/Home-AssistantConfig/wiki/Automations-for-batteries)  
 * [Bedhead light](/DubhAd/Home-AssistantConfig/wiki/Automations-bedhead-light)  
-* [Living room lighting](/DubhAd/Home-AssistantConfig/wiki/Automations-living-room-lighting)
+* [Living room lighting](/DubhAd/Home-AssistantConfig/wiki/Automations-for-living-room-lighting)
 
 ***
 
