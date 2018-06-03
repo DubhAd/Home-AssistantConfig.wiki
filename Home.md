@@ -1,5 +1,12 @@
 So, you've browsed the README files, possibly even [my blog](https://blog.ceard.tech/), and you're wondering why this started, and what my approach is?
 
+# Priorities
+
+0. Don't break normal behaviour - eg a light switch must turn lights on and off
+1. Automate
+2. Voice control
+3. Manual control via a phone, tablet, or whatever
+
 ## In the beginning
 
 Our last house was many decades old when we moved in, and it was in a heck of a state. It needed just about everything doing, wiring, plumbing, windows. When we did the rewiring we put put outside lights in, with switches where we wanted them.
