@@ -1,24 +1,25 @@
 The living room lighting is driven primarily by the following automations:
 
-* `lounge_dark_motion`
-* `table_light_on`
-* `dark_tv_on`
-* `darker_tv_on`
-* `lounge_in_daylight_2`
-* `lounge_in_daylight`
+* `automation.lounge_dark_motion`
+* `automation.table_light_on`
+* `automation.dark_tv_on`
+* `automation.darker_tv_on`
+* `automation.lounge_in_daylight_2`
+* `automation.lounge_in_daylight`
 
-They're also controlled by the `bedtime` automation, and the `bedtime_slow_off` script.
+They're also controlled by the `automation.bedtime` automation, and the `script.bedtime_slow_off` script.
 
 The following devices are used:
 
-* Three switches (`table_light`, `tv_light`, `cabinet_light`)
-* One multi-sensor (`living_room`)
-* The state of a Chromecast (`livingroom_chromecast`)
+* Three switches (`switch.table_light`, `switch.tv_light`, `switch.cabinet_light`)
+* One multi-sensor (`sensor.living_room_*`)
+* The state of the TV (`media_player.samsung_tv_remote`, `media_player.cast_living_room_tv`, `device_tracker.livingroom_chromecast`)
+* The state of the Sonos (`media_player.living_room`)
 
-One input_boolean is specific to these automations (`livingroom_lights_auto`), and the following other booleans are used:
+One input_boolean is specific to these automations (`input_boolean.livingroom_lights_auto`), and the following other booleans are used:
 
-* `adults_away` - whether all the adults are away
-* `all_away` - whether everybody is away
+* `input_boolean.adults_away` - whether all the adults are away
+* `input_boolean.all_away` - whether everybody is away
 
 ### Notes
 
@@ -29,11 +30,11 @@ One input_boolean is specific to these automations (`livingroom_lights_auto`), a
 
 ## [lounge_dark_motion](/DubhAd/Home-AssistantConfig/blob/master/automation/lounge_dark_motion.yaml)
 
-When motion is detected, and the light level is below 5, the TV is off, and the table light is off, then turn it on, and turn on the `livingroom_lights_auto` input boolean.
+When motion is detected, and the light level is below 5, the TV is off, and the table light is off, then turn it on, and turn on the `input_boolean.livingroom_lights_auto` input boolean.
 
 ## [lounge_dark_motion](/DubhAd/Home-AssistantConfig/blob/master/automation/table_light_on.yaml)
 
-When there's been no motion for 2 minutes, and the `livingroom_lights_auto` input boolean is on, and the table light is on, turn it and the `livingroom_lights_auto` input boolean off.
+When there's been no motion for 2 minutes, and the `livingroom_lights_auto` input boolean is on, and the table light is on, turn it and the `input_boolean.livingroom_lights_auto` input boolean off.
 
 # Light level controlled
 
@@ -55,7 +56,7 @@ This is a bit more complicated. It triggers when either the light level drops be
 
 There's a time delay on the light level to stop the light turning on just because a cloud passes in front of the sun.
 
-If all of those are met, then the `livingroom_lights_auto` input boolean is turned off, we turn off the `lounge_in_daylight_2` automation, turn on the TV light, and then turn on the `lounge_in_daylight_2` ten seconds later.
+If all of those are met, then the `input_boolean.livingroom_lights_auto` input boolean is turned off, we turn off the `automation.lounge_in_daylight_2` automation, turn on the TV light, and then turn on `automation.lounge_in_daylight_2` ten seconds later.
 
 Why turn off the other automation? Because that *might* cause the light level to spike above the target level in there while the state of the light is still showing as off. If that happens that other automation runs, turning off the lights immediately...
 
@@ -66,7 +67,7 @@ This is a bit more complicated again, we trigger on the following events:
 * The light level is below 13 for 5 minutes, 6 for one minute, or below 1
 * The TV turns on (any of the three entities)
 * The Sonos starts playing
-* Lighting automations are enabled (`lighting_automations` is turned on)
+* Lighting automations are enabled (`input_boolean.lighting_automations` is turned on)
 
 Then we check to see if the following are true:
 
@@ -75,4 +76,4 @@ Then we check to see if the following are true:
 * People are home
 * The TV is on or the Sonos is playing
 
-If all of those are met, then the `livingroom_lights_auto` input boolean is turned off, we turn off the `lounge_in_daylight_2` automation, turn on the lights with `scene.lounge_lights_on`, and then turn on the `lounge_in_daylight_2` automation ten seconds later.
+If all of those are met, then the `livingroom_lights_auto` input boolean is turned off, we turn off the `automation.lounge_in_daylight_2`, turn on the lights with `scene.lounge_lights_on`, and then turn on the `automation.lounge_in_daylight_2` ten seconds later.
