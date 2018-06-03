@@ -25,7 +25,7 @@ When the &#9679; button is held down, the remote sends Scene ID 12, triggering t
 * [`script.bedhead_light_dim`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_dim.yaml) - Gets the current brightness level, subtracts the step value, and sets the light to that, capping at the minimum brightness level chosen. If the light is above the minimum it then starts the other script
 * [`script.bedhead_light_dim_pause`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_dim_pause.yaml) - delays for one millisecond, then starts the other script
 
-When the &#9675; button is held down, the remote sends Scene ID 42, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 41 which triggers the second automation to stop both scripts.
+When the &#9675; button is held down, the remote sends Scene ID 32, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 31 which triggers the second automation to stop both scripts.
 
 ## Warmer
 
@@ -34,7 +34,7 @@ When the &#9675; button is held down, the remote sends Scene ID 42, triggering t
 * [`script.bedhead_light_warm`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_warm.yaml) - Gets the current mireds, adds the step value, and sets the light to that, capping at the maximum mireds for the light. If the light is below the maximum it then starts the other script
 * [`script.bedhead_light_warm_pause`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_warm_pause.yaml) - delays for one millisecond, then starts the other script
 
-When the **+** button is held down, the remote sends Scene ID 12, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 11 which triggers the second automation to stop both scripts.
+When the **+** button is held down, the remote sends Scene ID 42, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 41 which triggers the second automation to stop both scripts.
 
 ## Cooler
 
@@ -58,11 +58,11 @@ It's possible to turn the Yeelight on, change the settings, and turn it off agai
 * [`automation.bedhead-light-dim-sunset-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-sunset-2.yaml) - at sunset, set it to maximum brightness
 * [`automation.bedhead-light-dim-sunset`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim-sunset.yaml) - at sunset, if the light is off, set it to maximum brightness and turn it off again
 * [`automation.bedhead-light-dim`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-dim.yaml) - At 22:15 dims it (roughly half brightness)
-* [`automation.bedhead-light-left-on`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-left-on.yaml) - If the light is left on for half an hour, between sunrise and sunset, and the media player is off, turn the light off
-* [`automation.bedhead_light_on_morning`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_light_on_morning.yaml)
-* [`automation.bedhead-light-on-night`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-on-night.yaml)
-* [`automation.bedhead_turn_off`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_off.yaml)
-* [`automation.bedhead_turn_on_cool`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_on_cool.yaml)
+* [`automation.bedhead-light-left-on`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-left-on.yaml) - If the light is left on for half an hour, between sunrise and sunset, and both media players are off, turn the light off
+* [`automation.bedhead_light_on_morning`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_light_on_morning.yaml) - when the light is turned on in the morning, turn it to white and maximum brightness
+* [`automation.bedhead-light-on-night`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead-light-on-night.yaml) - If the light is left on for half an hour, between sunset and sunrise, and both media players are off, turn the light off
+* [`automation.bedhead_turn_off`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_off.yaml) - When the &#9675; button is pushed the remote sends Scene ID 30, and this turns off the light (and any light control scripts that are still running)
+* [`automation.bedhead_turn_on_cool`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_on_cool.yaml) - When the **-** button is double pressed, the remote sends Scene ID 43, and this turns on the light with the coolest white at the current brightness  (and any light control scripts that are still running)
 * [`automation.bedhead_turn_on_max`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_on_max.yaml)
 * [`automation.bedhead_turn_on_min`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_on_min.yaml)
 * [`automation.bedhead_turn_on_red`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/bedhead_turn_on_red.yaml)
