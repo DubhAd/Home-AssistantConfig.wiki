@@ -45,4 +45,27 @@ When the **+** button is held down, the remote sends Scene ID 12, triggering the
 
 When the **-** button is held down, the remote sends Scene ID 22, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 21 which triggers the second automation to stop both scripts.
 
-# Other automation
+# Other automations
+
+* [`automation.bedhead-light-bright-sunrise`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim-late-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim-late`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim-midnight-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim-midnight`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim-sunset-2`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim-sunset`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-dim`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-left-on`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_light_on_morning`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead-light-on-night`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_off`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_on_cool`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_on_max`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_on_min`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_on_red`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_on_warm`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_on`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_red`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_white_max`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
+* [`automation.bedhead_turn_white`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/.yaml)
