@@ -4,7 +4,8 @@ This in part started off helping somebody on Discord with what turned into [this
 
 This consists of 8 scripts, and 8 automations, a [Yeelight strip](https://www.yeelight.com/en_US/product/pitaya), and a [Z-Wave remote control](https://nodon.fr/en/nodon/z-wave-octan-remote/).
 
-* `input_number.light_step` - controls the size of the steps between levels
+* `input_number.light_step` - controls the size of the brightness steps between levels
+* `input_number.light_step_colour` - controls the size of the colour steps between levels
 * `input_number.light_maximum` - sets the maximum brightness
 * `input_number.light_minimum` - sets the minimum brightness
 
