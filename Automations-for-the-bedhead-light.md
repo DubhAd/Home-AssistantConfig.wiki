@@ -25,6 +25,24 @@ When the &#9679; button is held down, the remote sends Scene ID 12, triggering t
 * [`script.bedhead_light_dim`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_dim.yaml) - Gets the current brightness level, subtracts the step value, and sets the light to that, capping at the minimum brightness level chosen. If the light is above the minimum it then starts the other script
 * [`script.bedhead_light_dim_pause`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_dim_pause.yaml) - delays for one millisecond, then starts the other script
 
-When the &#9675; button is held down, the remote sends Scene ID 32, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 31 which triggers the second automation to stop both scripts.
+When the &#9675; button is held down, the remote sends Scene ID 42, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 41 which triggers the second automation to stop both scripts.
+
+## Warmer
+
+* [`automation.master_bedhead_warm`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/master_bedhead_warm.yaml) - starts `script.bedhead_light_warm`
+* [`automation.master_bedhead_warm_stop`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/master_bedhead_warm_stop.yaml) - stops both scripts
+* [`script.bedhead_light_warm`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_warm.yaml) - Gets the current mireds, adds the step value, and sets the light to that, capping at the maximum mireds for the light. If the light is below the maximum it then starts the other script
+* [`script.bedhead_light_warm_pause`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_warm_pause.yaml) - delays for one millisecond, then starts the other script
+
+When the **+** button is held down, the remote sends Scene ID 12, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 11 which triggers the second automation to stop both scripts.
+
+## Cooler
+
+* [`automation.master_bedhead_cool`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/master_bedhead_cool.yaml) - starts `script.bedhead_light_cool`
+* [`automation.master_bedhead_cool_stop`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/automation/master_bedhead_cool_stop.yaml) - stops both scripts
+* [`script.bedhead_light_cool`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_cool.yaml) - Gets the current mireds, subtracts the step value, and sets the light to that, capping at the minimum mireds level for the light. If the light is above the minimum it then starts the other script
+* [`script.bedhead_light_cool_pause`](https://github.com/DubhAd/Home-AssistantConfig/blob/master/scripts/bedhead_light_cool_pause.yaml) - delays for one millisecond, then starts the other script
+
+When the **-** button is held down, the remote sends Scene ID 22, triggering the automation the two scripts to loop, increasing the brightness. When the button is released it sends Scene ID 21 which triggers the second automation to stop both scripts.
 
 # Other automation
