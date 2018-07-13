@@ -18,6 +18,13 @@
 [Lovelace UI](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-home)
 * [Overview](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-overview)
+* [Map](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-map)
+* [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
+* [Devices](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-devices)
+* [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
+* [Cameras](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-cameras)
+* [Weather](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-weather)
+* [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
 
 [My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
