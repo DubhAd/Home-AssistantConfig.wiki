@@ -1,0 +1,1 @@
+This shows all the various weather sensors. Given the [weather forecast card](https://www.home-assistant.io/lovelace/weather-forecast/) I'm going to switch at least one of these to the `weather` version.
