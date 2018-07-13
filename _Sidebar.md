@@ -15,6 +15,8 @@
 
 ***
 
+[Lovelace UI](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui)
+
 [My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
 * [Lights and switches](/DubhAd/Home-AssistantConfig/wiki/View-Lights-and-Switches)
