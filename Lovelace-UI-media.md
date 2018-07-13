@@ -1,0 +1,1 @@
+Here's where the overview of all the media devices can be found, using the [media control card](https://www.home-assistant.io/lovelace/media-control/).
