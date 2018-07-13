@@ -17,6 +17,7 @@
 
 [Lovelace UI](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-home)
+* [Overview](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-overview)
 
 [My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
