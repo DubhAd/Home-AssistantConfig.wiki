@@ -1,0 +1,1 @@
+This consists of a [map card](https://www.home-assistant.io/lovelace/map/) per person, so there's a single place to easily see where we each are. The default zoom level is currently a bit excessive, so you have to zoom out to make sense of where they are, but it's early days.
