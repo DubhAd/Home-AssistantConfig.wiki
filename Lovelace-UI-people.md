@@ -1,0 +1,1 @@
+This shows the "under the hood" things about people and calendars. It's going to get moved to the right of the divider.
