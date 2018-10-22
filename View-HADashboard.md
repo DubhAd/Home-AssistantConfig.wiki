@@ -1,6 +1,4 @@
-Currently there's only one of these that sees regular use - the one for the phone.
-
-At some point I'll set up permanent displays and make more use of these, and floorplan
+With the arrival of the new Google Home app and the smart home controls, these are no longer used and AppDaemon is actually stopped.
 
 ## Phone
 
