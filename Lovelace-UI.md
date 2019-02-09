@@ -2,6 +2,6 @@ So, [Lovelace](https://www.home-assistant.io/lovelace/) arrived, and it's totall
 
 The top bar hasn't changed much:
 
-![top bar](https://imgur.com/a/LdklSmG)
+![top bar](https://i.imgur.com/cWSqSpz.png)
 
 Everything to the right of the three dots is just "admin" stuff, and I'll likely skip it since it's pretty much the same as on the stock UI layout.
