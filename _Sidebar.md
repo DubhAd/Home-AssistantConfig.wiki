@@ -17,30 +17,18 @@
 
 [Lovelace UI](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-home)
-* [Overview](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-overview)
 * [Map](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-map)
 * [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
-* [Devices](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-devices)
-* [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
 * [Cameras](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-cameras)
-* [Weather](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-weather)
 * [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
-
-[My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
-* [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
-* [Rooms](/DubhAd/Home-AssistantConfig/wiki/View-Rooms)
-* Map
-* [Media](/DubhAd/Home-AssistantConfig/wiki/View-Media)
-* [Cameras](/DubhAd/Home-AssistantConfig/wiki/View-Cameras)
-* [Train status](/DubhAd/Home-AssistantConfig/wiki/View-Train-status)
-* Divider
-* [People](/DubhAd/Home-AssistantConfig/wiki/View-People)
-* [Information](/DubhAd/Home-AssistantConfig/wiki/View-Information)
+* ---
+* [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
+* Info
 * Z-Wave
-* [Automations](/DubhAd/Home-AssistantConfig/wiki/View-Automations)
-* [Alarm Automations](/DubhAd/Home-AssistantConfig/wiki/View-Alarm-Automations)
-* [Inputs](/DubhAd/Home-AssistantConfig/wiki/View-Inputs)
-* [Scripts](/DubhAd/Home-AssistantConfig/wiki/View-Scripts)
+* Automations
+* Alarm automations
+* Inputs
+* Scripts
 
 Other UIs
 * [Floorplan](/DubhAd/Home-AssistantConfig/wiki/View-Floorplan)
