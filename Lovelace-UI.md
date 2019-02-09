@@ -1,6 +1,6 @@
 So, [Lovelace](https://www.home-assistant.io/lovelace/) arrived, and it's totally awesome (or at least it's already really good, and has the promise of being totally awesome).
 
-The top bar hasn't changed much:
+The top bar is all icons:
 
 ![top bar](https://i.imgur.com/cWSqSpz.png)
 
