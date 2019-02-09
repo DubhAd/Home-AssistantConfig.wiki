@@ -4,4 +4,4 @@ The top bar hasn't changed much:
 
 ![top bar](https://i.imgur.com/cWSqSpz.png)
 
-Everything to the right of the three dots is just "admin" stuff, and I'll likely skip it since it's pretty much the same as on the stock UI layout.
+Everything to the right of the three dots is just "admin" stuff
