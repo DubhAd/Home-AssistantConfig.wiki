@@ -35,8 +35,8 @@
 * [Train status](/DubhAd/Home-AssistantConfig/wiki/View-Train-status)
 * Divider
 * [People](/DubhAd/Home-AssistantConfig/wiki/View-People)
-* [Network](/DubhAd/Home-AssistantConfig/wiki/View-Network)
 * [Information](/DubhAd/Home-AssistantConfig/wiki/View-Information)
+* Z-Wave
 * [Automations](/DubhAd/Home-AssistantConfig/wiki/View-Automations)
 * [Alarm Automations](/DubhAd/Home-AssistantConfig/wiki/View-Alarm-Automations)
 * [Inputs](/DubhAd/Home-AssistantConfig/wiki/View-Inputs)
