@@ -28,14 +28,13 @@
 
 [My HA UI](/DubhAd/Home-AssistantConfig/wiki/My-HA-UI)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/Default-View)
-* [Lights and switches](/DubhAd/Home-AssistantConfig/wiki/View-Lights-and-Switches)
 * [Rooms](/DubhAd/Home-AssistantConfig/wiki/View-Rooms)
-* [Second bedroom](/DubhAd/Home-AssistantConfig/wiki/View-Second-Bedroom)
-* [People](/DubhAd/Home-AssistantConfig/wiki/View-People)
-* [Cameras](/DubhAd/Home-AssistantConfig/wiki/View-Cameras)
-* [Weather](/DubhAd/Home-AssistantConfig/wiki/View-Weather)
+* Map
 * [Media](/DubhAd/Home-AssistantConfig/wiki/View-Media)
+* [Cameras](/DubhAd/Home-AssistantConfig/wiki/View-Cameras)
 * [Train status](/DubhAd/Home-AssistantConfig/wiki/View-Train-status)
+* Divider
+* [People](/DubhAd/Home-AssistantConfig/wiki/View-People)
 * [Network](/DubhAd/Home-AssistantConfig/wiki/View-Network)
 * [Information](/DubhAd/Home-AssistantConfig/wiki/View-Information)
 * [Automations](/DubhAd/Home-AssistantConfig/wiki/View-Automations)
