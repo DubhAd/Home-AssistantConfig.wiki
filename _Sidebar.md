@@ -23,7 +23,7 @@
 * [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
 * ---
 * [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
-* Info
+* [Info](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-info)
 * Z-Wave
 * Automations
 * Alarm automations
