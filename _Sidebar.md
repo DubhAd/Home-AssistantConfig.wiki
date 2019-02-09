@@ -25,8 +25,7 @@
 * [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
 * [Info](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-info)
 * [Z-Wave](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-Z-Wave)
-* Automations
-* Alarm automations
+* [Automations](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-automations)
 * Inputs
 * Scripts
 
