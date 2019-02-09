@@ -1,6 +1,6 @@
 The new "home" view makes use of the new [Glance card](https://www.home-assistant.io/lovelace/glance/), and the [entity filter cards](https://www.home-assistant.io/lovelace/entity-filter/). Oh, and the [vertical stack card](https://www.home-assistant.io/lovelace/vertical-stack/).
 
-![Imgur](https://i.imgur.com/xYR5nV8.png)
+![Imgur](https://i.imgur.com/NI7HChM.png)
 
 There are three vertical stacks
 
