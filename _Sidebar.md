@@ -17,6 +17,7 @@
 
 [Lovelace UI](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-home)
+* [Rooms](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-rooms)
 * [Map](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-map)
 * [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
 * [Cameras](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-cameras)
