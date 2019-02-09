@@ -1,1 +1,1 @@
-Currently just one camera, and it uses the [panel view](https://www.home-assistant.io/lovelace/views/#panel) to display the image full screen.
+Currently just one camera, and it uses the [Surveillance card](https://github.com/custom-cards/surveillance-card) to display the image.
