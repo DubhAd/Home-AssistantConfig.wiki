@@ -22,11 +22,12 @@
 * [Floorplan](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-floorplan)
 * [Map](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-map)
 * [Cameras](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-cameras)
-* [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
 * ---
-* [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
+* [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
 * [Rooms](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-rooms)
+* [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
 * [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
+* ---
 * [Info](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-info)
 * [Z-Wave](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-Z-Wave)
 * [Automations](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-automations)
