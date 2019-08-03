@@ -17,22 +17,21 @@
 
 [Lovelace UI](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui)
 * [Default view](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-home)
-* [Rooms](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-rooms)
+* [Downstairs](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-ground)
+* [Upstairs](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-upstairs)
+* [Floorplan](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-floorplan)
 * [Map](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-map)
-* [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
 * [Cameras](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-cameras)
 * [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
 * ---
+* [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
+* [Rooms](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-rooms)
 * [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
 * [Info](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-info)
 * [Z-Wave](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-Z-Wave)
 * [Automations](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-automations)
 * Inputs
 * Scripts
-
-Other UIs
-* [Floorplan](/DubhAd/Home-AssistantConfig/wiki/View-Floorplan)
-* [HA Dashboards](/DubhAd/Home-AssistantConfig/wiki/View-HADashboard)
 
 ***
 
