@@ -1,5 +1,7 @@
 The new "home" view makes use of the [Glance card](https://www.home-assistant.io/lovelace/glance/), and the [entity filter cards](https://www.home-assistant.io/lovelace/entity-filter/).
 
+The entity filter cards are used to keep a view that's simple, and only shows the things that matter.
+
 ![Imgur](https://i.imgur.com/FC05DnJ.png)
 
 The cards are:
