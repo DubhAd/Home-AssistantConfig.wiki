@@ -1,1 +1,1 @@
-Currently just one camera, and it uses the [Surveillance card](https://github.com/custom-cards/surveillance-card) to display the image.
+Currently just one camera, it used to use the [Surveillance card](https://github.com/custom-cards/surveillance-card) but now I've updated Home Assistant I'm using the [Picture Entity card](https://www.home-assistant.io/lovelace/picture-entity/).
