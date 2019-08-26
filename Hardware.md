@@ -2,11 +2,13 @@ Here's a list of all the hardware I'm using, first for home automation, then in 
 
 ## Home Automation hardware
 
+* Old i5 Laptop
+  * This runs my main Home Assistant instance
+
 * [Raspberry Pi3](https://www.raspberrypi.org/products/)
-  * I've got half a dozen of these now. I run Plex on one, PiVPN on another, one is my backup server, one runs a Minecraft server, one manages the cameras, and obviously one runs Home Assistant
+  * I've got half a dozen of these now. I run Plex on one, PiVPN on another, one is my backup server, one runs a Minecraft server, one manages the cameras, and obviously one runs my Z-Wave instance of Home Assistant
   * [Sandisk Extreme](https://www.sandisk.co.uk/home/memory-cards/microsd-cards/extreme-microsd) micro SD cards
     * Each Pi has two of these, one onboard and one in a [Kingston MicroSD reader](https://www.kingston.com/en/flash/readers/fcr-mrg2) so I can do bootable backups with rpi-clone.
-  * [CSL Bluetooth adapter](https://www.amazon.co.uk/gp/product/B00VFT4LD2/) for the [Bluetooth device tracker](https://home-assistant.io/components/device_tracker.bluetooth_tracker/), to augment the Nmap device tracker (uses a CSR8510 A10 chip)
 
 Z-Wave
 * Z-Wave.me [Razberry](https://razberry.z-wave.me/) Z-Wave board - it has the advantage of not using a USB port, but does require that the onboard Bluetooth is disabled
