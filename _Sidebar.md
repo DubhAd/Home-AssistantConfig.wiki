@@ -27,7 +27,7 @@
 * [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
 * [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
 * [Info](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-info)
-* Devices
+* [Devices](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-Devices)
 * Inputs
 * ---
 * [Automations](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-automations)
