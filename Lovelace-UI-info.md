@@ -1,3 +1,1 @@
-Here's information on devices, room states, and the likes
-
-![Info](https://i.imgur.com/nWwQO1b.png)
+This is now a list of all the rooms, whether they're occupied, and what their mode is. Almost all of this is a placeholder for the future, for example I have no way of knowing whether the Utility room is occupied.
