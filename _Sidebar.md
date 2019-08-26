@@ -24,7 +24,6 @@
 * [Cameras](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-cameras)
 * ---
 * [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
-* [Rooms](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-rooms)
 * [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
 * [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
 * [Info](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-info)
