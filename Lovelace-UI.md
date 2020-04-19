@@ -1,7 +1,10 @@
 So, [Lovelace](https://www.home-assistant.io/lovelace/) arrived, and it's totally awesome (or at least it's already really good, and has the promise of being totally awesome).
 
-The top bar is all icons:
+I now have four Dashboards:
 
-![top bar](https://i.imgur.com/sGH9IAg.png)
+* Overview - the dynamic overview, floorplan, view per floor, security cameras, media players
+* People - a set of maps showing everybody, neary lightning strikes, and a map per person (plus the car)
+* Admin - all the admin functions (view of the toggles, device state, etc)
+* Automations - all the automations and scripts
 
-Everything to the right of the three dots is just "admin" stuff, or stuff that I'm currently debating removing
+The top bars are purely icons
