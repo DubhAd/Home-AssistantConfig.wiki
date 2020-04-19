@@ -37,4 +37,4 @@ Later I added two more points:
 3. What would make things easier
 4. It mustn't require people un-learning behaviours
 
-I've not bought anything until I've identified the problem, and worked out the possible solution (or solutions). Once I've identified the options for solving the problem, I'll work through the devices or software that can be used, with a preference towards Z-Wave (since I'm already using Z-Wave). Then I'll check the reviews of the options, read forum threads on people's experiences, etc. Only when I'm happy that it'll work the way I want, reliably, will I buy anything.
+I've not bought anything until I've identified the problem, and worked out the possible solution (or solutions). Once I've identified the options for solving the problem, I'll work through the devices or software that can be used, with a preference towards Z-Wave and Zigbee (since I'm already using those protocols). Then I'll check the reviews of the options, read forum threads on people's experiences, etc. Only when I'm happy that it'll work the way I want, reliably, will I buy anything.
