@@ -1,18 +1,22 @@
-The new "home" view makes use of the [Glance card](https://www.home-assistant.io/lovelace/glance/), and the [entity filter cards](https://www.home-assistant.io/lovelace/entity-filter/).
+The new ["home" view](https://github.com/DubhAd/Home-AssistantConfig/blob/live/lovelace/view-home.yaml) makes use of the [Mushroom cards](https://github.com/piitaya/lovelace-mushroom), the [Hourly Weather](https://github.com/decompil3d/lovelace-hourly-weather) card, the [Frigate card](https://github.com/dermotduffy/frigate-hass-card), and a bunch of [Glance cards](https://www.home-assistant.io/lovelace/glance/) wrapped with [Auto-Entities](https://github.com/thomasloven/lovelace-auto-entities).
 
-The entity filter cards are used to keep a view that's simple, and only shows the things that matter.
+The aim is to only shows the things that matter.
 
-![Imgur](https://i.imgur.com/FC05DnJ.png)
+![Imgur](https://i.imgur.com/6PviDe5.png)
 
 The cards are:
 
-1. An entity filter card showing any active alerts (for the garage doors being open)
-2. People's locations using the [person sensors](/DubhAd/Home-AssistantConfig/blob/master/sensors/person_person1.yaml)
-3. An entity filter card showing rooms that are occupied
-4. An entity filter card showing any active motion sensors
-5. An entity filter card showing the downstairs doors and windows open
-6. An entity filter card showing the upstairs doors and windows open
-7. An entity filter card showing the lights (and sockets) that are on
-8. A weather card
+1. Mushroom chips showing where we are, what the weather is, and the state of the alarm
+2. The weather forecast
+3. The front camera
+4. Auto entities showing any:
+   1. Alerts
+   2. Unavailable entities (currently showing one phone alarm, courtesy of the official Android app)
+   3. Active leak sensors
+   4. Media players that are playing (currently showing the two TVs and the Sky Q box)
+   5. Presence sensors reporting motion/presence
+   6. Open exterior doors and windows
+   7. _Closed_ interior doors
+   8. Lights that are on
 
-Yes, a lot of entity filter cards. It means cards are only shown when necessary.
+Yes, a lot of auto-entity cards. It means cards are only shown when necessary.
