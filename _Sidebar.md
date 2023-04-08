@@ -1,4 +1,4 @@
-[My blog](https://ceard.tech/)
+[My blog](https://blog.ceard.tech/)
 
 ***
 
@@ -27,7 +27,6 @@
 ***
 
 [Hardware](/DubhAd/Home-AssistantConfig/wiki/Hardware)  
-[Software](/DubhAd/Home-AssistantConfig/wiki/Software)
 
 ***
 
