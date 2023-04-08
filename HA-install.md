@@ -1,7 +1,5 @@
-I'm running my Home Assistant install on Raspbian Jessie, with what is effectively a manual [Python virtual environment](https://virtualenv.pypa.io/en/latest/) install (effectively [like this](https://blog.ceard.tech/2017/12/installing-home-assistant-in-virtual.html)). I used the old [all in one](https://home-assistant.io/docs/installation/raspberry-pi-all-in-one/) installer, back when Hassbian was new and using Z-Wave was included with the all in one install, but not anything else.
+I'm running my Home Assistant install on Debian Bullseye, with a manual [Python virtual environment](https://virtualenv.pypa.io/en/latest/) install (using [pyenv](https://github.com/pyenv/pyenv)). I first used the old [all in one](https://home-assistant.io/docs/installation/raspberry-pi-all-in-one/) installer, back when Hassbian was new and using Z-Wave was included with the all in one install, but not anything else. 
 
-The system has been updated steadily since, while still Jessie under the hood I've [manually upgraded Python](https://blog.ceard.tech/2017/12/upgrading-python-virtual-environment.html) to Python 3.6 and rebuilt the virtual environment.
+The system has been updated steadily since, and migrated between hosts twice - once from the Pi to an old laptop, and then from the laptop to a mini-PC.
 
-The same Pi also runs NGINX, for handling remote access, and Mosquitto, for experimentation. NGINX is where I handle TLS, and authentication. Mosquitto I'm using so I can connect another HA instance using [MQTT eventstream](https://home-assistant.io/components/mqtt_eventstream/), and experiment without having to restart my main instance.
-
-Until I added Mosquitto the Pi stayed under 5% utilisation most of the time, with occasional spikes of 25% or so. With persistence enabled that changed to staying around 25% utilisation, with regular peaks above 80% - largely down to I/O wait. Removing persistence has helped significantly, peaks are now under 40%.
+The same system also runs Traefik, for handling remote access, and Mosquitto for Zigbee2MQTT, Frigate and other things. Traefik is where I handle TLS.
