@@ -23,23 +23,6 @@
 * [Upstairs](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-upstairs)
 * [Cameras](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-cameras)
 * [Media](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-media)
-* ---
-* People
-* [Map](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-map)
-* [People](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-people)
-* ---
-* Admin
-* Inputs
-* [Info](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-info)
-* [Devices](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-Devices)
-* Cameras
-* Weather
-* [Transport](/DubhAd/Home-AssistantConfig/wiki/lovelace-ui-transport)
-* Cast
-* ---
-* Automations
-* [Automations](/DubhAd/Home-AssistantConfig/wiki/Lovelace-UI-automations)
-* Scripts
 
 ***
 
